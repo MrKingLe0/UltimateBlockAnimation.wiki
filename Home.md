@@ -26,6 +26,6 @@
 
 ## ▸ Requirements
 
-* **Server:** Paper `1.21.11+` / `26.2` (or Paper forks like Purpur)
+* **Server:** Paper `1.21.11+` / `26.x` (or Paper forks like Purpur)
 * **Java:** Java 21 or newer
 * **Dependencies:** None (100% standalone)
